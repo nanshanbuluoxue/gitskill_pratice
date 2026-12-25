@@ -1,1 +1,2 @@
-v1:  hotfix security
+v1: hotfix security + UI dark mode
+
